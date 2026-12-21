@@ -7,6 +7,7 @@ from stock_validation.stock import Stock
 
 class InventoryAudit(BaseAudit):
     """ this is inventory child class"""
+    """ loads csv file"""
 
     def __init__(self, items_file):
         super().__init__()
