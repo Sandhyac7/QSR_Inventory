@@ -1,0 +1,6 @@
+transaction_id,item_code,transaction_type,quantity
+101,BUN,IN,50
+101,BUN,IN,50
+102,PIZZA,YES,38
+104,PAT,OUT,70
+105,,OUT,10

@@ -1,0 +1,5 @@
+ERROR: Bad item skipped at row 4 ({'code': 'q', 'name': 're', 'starting': 'ye', 'physical': None, 'daily_use': None}): invalid literal for int() with base 10: 'ye'
+WARNING: Duplicate skipped: 101
+ERROR: Bad transaction skipped at row 4 ({'transaction_id': '102', 'item_code': 'PIZZA', 'transaction_type': 'YES', 'quantity': '38'}): 'Unknown item_code: PIZZA'
+ERROR: Missing transaction data at row 6 (empty 'item_code'): {'transaction_id': '105', 'item_code': '', 'transaction_type': 'OUT', 'quantity': '10'}
+ERROR: Missing transaction IDs: [102, 103]

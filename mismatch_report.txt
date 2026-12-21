@@ -1,0 +1,16 @@
+QSR STOCK MISMATCH REPORT
+Duplicate Transactions : [101]
+Missing Transaction IDs: [102, 103]
+Missing Row Entries    : [4, 6]
+
+[MISMATCH] Burger Buns
+  Expected: 150 | Physical: 112 | Diff: -38
+* Possible Reason: Unrecorded usage, damage, or theft.
+* Possible Reason: Duplicate or missing transaction in system count.
+
+[MISMATCH] Chicken Patties
+  Expected: 10 | Physical: 35 | Diff: +25
+* Alert: Unusually high consumption today.
+* Possible Reason: Delivery arrived on shelf without being entered in system.
+* Possible Reason: Duplicate or missing transaction in system count.
+
