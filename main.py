@@ -6,7 +6,7 @@ from stock_validation.check import InventoryAudit
 
 
 
-def main_function(): 
+def main_function(): #inventory management
 
 
     audit = InventoryAudit("inventory_management/items.csv")
