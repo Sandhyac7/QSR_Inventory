@@ -6,8 +6,7 @@ from stock_validation.check import InventoryAudit
 
 
 
-def main_function(): #inventory management
-
+def main_function(): #stock validation merge and inventory management
 
     audit = InventoryAudit("inventory_management/items.csv")
 
